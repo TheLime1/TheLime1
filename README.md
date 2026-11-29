@@ -28,10 +28,11 @@
 
 ## 🚀 Current Platforms & Projects
 
-- **Owner & Founder:** Building [espritads.site](https://espritads.site), an expanding SaaS and campus ecosystem.
-  - **Are you an ESPRIT student?** Check out [portal.espritads.site](https://portal.espritads.site) for an upgraded student dashboard to track grades, schedules, and find empty classrooms.
-- **Indie Game Developer:** Released my first game, **Auto Blocks**, on the s&box platform. Built an automation-inspired puzzle game featuring progression systems, bots, upgrades, quests, and leaderboards.
-  - 🎮 Play here: https://sbox.game/limestudio/auto_blocks
+**Founder of [ESPRIT Ads](https://espritads.site) (sold in July 2026).** I built an all-in-one student platform for ESPRIT that reached 6,000+ users across web, mobile, and the ESPRIT Ads Network, with an average rating of 4.5+/5.
+
+**Owner of [Lime Studio](https://sbox.game/limestudio).** I build and publish indie games on s&box.
+
+[![Lime Studio s&box stats: players across released games and total hours played](https://raw.githubusercontent.com/TheLime1/TheLime1/sbox-stats/limestudio.svg)](https://raw.githubusercontent.com/TheLime1/TheLime1/sbox-stats/limestudio.json)
 
 ## 🛠️ Stuff I Enjoyed Making
 

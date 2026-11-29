@@ -1,0 +1,50 @@
+name: Lime Studio s&box stats
+
+on:
+  schedule:
+    # Monday at 09:23 in Tunis (08:23 UTC).
+    - cron: '23 8 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/sbox-stats.yml'
+      - 'scripts/update-sbox-stats.mjs'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: limestudio-sbox-stats
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: Read official stats and render
+        run: |
+          npm install --no-save --no-package-lock --ignore-scripts playwright@1.65.1
+          npx playwright install --with-deps chromium
+          node scripts/update-sbox-stats.mjs "$RUNNER_TEMP/limestudio-stats"
+      - uses: actions/checkout@v4
+        with:
+          ref: sbox-stats
+          path: stats-branch
+      - name: Publish changed stats only
+        working-directory: stats-branch
+        run: |
+          cp "$RUNNER_TEMP/limestudio-stats/"{limestudio.svg,limestudio.json} .
+          git add limestudio.svg limestudio.json
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh Lime Studio s&box stats'
+          git push origin HEAD:sbox-stats
