@@ -38,7 +38,7 @@
 
 ## 🛠️ Stuff I Enjoyed Making
 
-- **AI API Reverse Engineering:** Reverse-engineered the Poe API to get free access to ChatGPT Pro and Claude, contributing to [ading2210/poe-api](https://github.com/ading2210/poe-api). I also brute-forced API keys to build [TheLime1/aichat-cli](https://github.com/TheLime1/aichat-cli)—which was the very first "hacked" AI CLI tool available right after ChatGPT released.
+- **AI API Reverse Engineering:** Reverse-engineered the Poe API to get free access to ChatGPT Pro and Claude, contributing to [ading2210/poe-api](https://github.com/ading2210/poe-api). I also brute-forced API keys to build [TheLime1/aichat-cli](https://github.com/TheLime1/aichat-cli); it was the very first "hacked" AI CLI tool available right after ChatGPT released.
 - **Huawei LTE Router Hacking:** Reverse-engineered Huawei LTE routers and contributed core functionality to [Salamek/huawei-lte-api](https://github.com/Salamek/huawei-lte-api). I specifically added endpoints to block MAC addresses just so I could cut the Wi-Fi on other clients whenever I open CS:GO.
 
 <p align="center">
