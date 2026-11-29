@@ -28,11 +28,13 @@
 
 ## 🚀 Current Platforms & Projects
 
-**Founder of [ESPRIT Ads](https://espritads.site) (sold in July 2026).** I built an all-in-one student platform for ESPRIT that reached 6,000+ users across web, mobile, and the ESPRIT Ads Network, with an average rating of 4.5+/5.
+**Co-founder of [Civian](https://civian.app),** an AI résumé builder where you can browse jobs, start tailoring your résumé to a listing in one click, and generate a cover letter for the same role.
 
 **Owner of [Lime Studio](https://sbox.game/limestudio).** I build and publish indie games on s&box.
 
 [![Lime Studio s&box stats: players across released games and total hours played](https://raw.githubusercontent.com/TheLime1/TheLime1/sbox-stats/limestudio.svg)](https://raw.githubusercontent.com/TheLime1/TheLime1/sbox-stats/limestudio.json)
+
+**Founder of [ESPRIT Ads](https://espritads.site) (sold in July 2026).** I built an all-in-one student platform for ESPRIT that reached 6,000+ users across web, mobile, and the ESPRIT Ads Network, with an average rating of 4.5+/5.
 
 ## 🛠️ Stuff I Enjoyed Making
 
