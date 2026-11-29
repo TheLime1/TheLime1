@@ -28,7 +28,7 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-node@v4
         with:
-          node-version: '24'
+          node-version: '26'
       - name: Read official stats and render
         run: |
           npm install --no-save --no-package-lock --ignore-scripts playwright@1.65.1
