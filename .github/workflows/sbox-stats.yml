@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - uses: actions/setup-node@v4
@@ -34,7 +34,7 @@ jobs:
           npm install --no-save --no-package-lock --ignore-scripts playwright@1.65.1
           npx playwright install --with-deps chromium
           node scripts/update-sbox-stats.mjs "$RUNNER_TEMP/limestudio-stats"
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: sbox-stats
           path: stats-branch
